@@ -1,5 +1,7 @@
 # BPTF Mammary GRN Analyses
 
+> AI tools were used in developing this repository — see [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for details.
+
 Gene regulatory network (GRN) analyses comparing BPTF knockout (333HL) and wild-type (811NH) mouse mammary epithelial cells. Four parallel analysis arms — scATAC-seq chromatin accessibility, R-SCENIC transcription factor regulon inference, scTenifoldNet GRN rewiring, and transposable element expression — collectively characterise how loss of the BPTF/NURF chromatin remodeller alters the regulatory landscape of the mammary epithelium.
 
 ## Biological context
